@@ -135,7 +135,7 @@ $statusClasses = [
                     <a class="nav-link text-white-50" href="<?php echo e(BASE_URL); ?>/admin/trainers/index.php">Trainers</a>
                     <a class="nav-link text-white-50" href="<?php echo e(BASE_URL); ?>/admin/membership-plans/index.php">Membership Plans</a>
                     <a class="nav-link active bg-white bg-opacity-10 text-white" href="<?php echo e(BASE_URL); ?>/admin/memberships/index.php" aria-current="page">Memberships</a>
-                    <a class="nav-link text-white-50" href="#" aria-disabled="true">Payments</a>
+                    <a class="nav-link text-white-50" href="<?php echo e(BASE_URL); ?>/admin/payments/index.php">Payments</a>
                     <a class="nav-link text-white-50" href="#" aria-disabled="true">Attendance</a>
                     <a class="nav-link text-white-50" href="<?php echo e(BASE_URL); ?>/admin/workout-plans/index.php">Workout Plans</a>
                     <a class="nav-link text-white-50" href="#" aria-disabled="true">Progress</a>
