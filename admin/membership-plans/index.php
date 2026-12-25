@@ -209,7 +209,7 @@ $usedPlansCount = (int) $pdo->query('SELECT COUNT(DISTINCT plan_id) FROM members
                     <a class="nav-link" href="<?php echo htmlspecialchars(BASE_URL, ENT_QUOTES, 'UTF-8'); ?>/admin/members/index.php">Members</a>
                     <a class="nav-link" href="<?php echo htmlspecialchars(BASE_URL, ENT_QUOTES, 'UTF-8'); ?>/admin/trainers/index.php">Trainers</a>
                     <a class="nav-link active" href="<?php echo htmlspecialchars(BASE_URL, ENT_QUOTES, 'UTF-8'); ?>/admin/membership-plans/index.php">Membership Plans</a>
-                    <a class="nav-link disabled" href="#">Memberships</a>
+                    <a class="nav-link" href="<?php echo htmlspecialchars(BASE_URL, ENT_QUOTES, 'UTF-8'); ?>/admin/memberships/index.php">Memberships</a>
                     <a class="nav-link disabled" href="#">Payments</a>
                     <a class="nav-link disabled" href="#">Attendance</a>
                     <a class="nav-link" href="<?php echo htmlspecialchars(BASE_URL, ENT_QUOTES, 'UTF-8'); ?>/admin/workout-plans/index.php">Workout Plans</a>

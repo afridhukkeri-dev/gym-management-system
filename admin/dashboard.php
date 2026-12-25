@@ -24,7 +24,7 @@ try {
     $countQueries = [
         'members' => 'SELECT COUNT(*) AS total FROM members',
         'trainers' => 'SELECT COUNT(*) AS total FROM trainers',
-        'active_memberships' => "SELECT COUNT(*) AS total FROM memberships WHERE status = 'active'",
+        'active_memberships' => "SELECT COUNT(*) AS total FROM memberships WHERE status = 'active' AND start_date <= CURDATE() AND end_date >= CURDATE()",
         'total_payments' => 'SELECT COUNT(*) AS total FROM payments',
     ];
 
@@ -142,7 +142,7 @@ try {
                     <a class="nav-link" href="<?php echo htmlspecialchars(BASE_URL, ENT_QUOTES, 'UTF-8'); ?>/admin/members/index.php">Members</a>
                     <a class="nav-link" href="<?php echo htmlspecialchars(BASE_URL, ENT_QUOTES, 'UTF-8'); ?>/admin/trainers/index.php">Trainers</a>
                     <a class="nav-link" href="<?php echo htmlspecialchars(BASE_URL, ENT_QUOTES, 'UTF-8'); ?>/admin/membership-plans/index.php">Membership Plans</a>
-                    <a class="nav-link disabled" href="#">Memberships</a>
+                    <a class="nav-link" href="<?php echo htmlspecialchars(BASE_URL, ENT_QUOTES, 'UTF-8'); ?>/admin/memberships/index.php">Memberships</a>
                     <a class="nav-link disabled" href="#">Payments</a>
                     <a class="nav-link disabled" href="#">Attendance</a>
                     <a class="nav-link" href="<?php echo htmlspecialchars(BASE_URL, ENT_QUOTES, 'UTF-8'); ?>/admin/workout-plans/index.php">Workout Plans</a>
