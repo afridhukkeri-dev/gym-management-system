@@ -111,6 +111,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         try {
             $pdo->beginTransaction();
 
+            $memberLockStmt = $pdo->prepare('SELECT id FROM members WHERE id = :member_id FOR UPDATE');
+            $memberLockStmt->execute([':member_id' => $memberId]);
+            if (!$memberLockStmt->fetch()) {
+                throw new RuntimeException('Member record no longer exists.');
+            }
+
             $userSql = 'UPDATE users SET full_name = :full_name, email = :email, phone = :phone';
             $userParams = [
                 ':full_name' => $formData['full_name'],
