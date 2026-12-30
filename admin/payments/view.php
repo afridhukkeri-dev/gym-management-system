@@ -76,7 +76,7 @@ $successMessage = getFlash('success');
                     <a class="nav-link text-white-50" href="<?php echo e(BASE_URL); ?>/admin/attendance/index.php">Attendance</a>
                     <a class="nav-link text-white-50" href="<?php echo e(BASE_URL); ?>/admin/workout-plans/index.php">Workout Plans</a>
                     <a class="nav-link text-white-50" href="#" aria-disabled="true">Progress</a>
-                    <a class="nav-link text-white-50" href="#" aria-disabled="true">Reports</a>
+                    <a class="nav-link text-white-50" href="<?php echo e(BASE_URL); ?>/admin/reports/index.php">Reports</a>
                     <a class="nav-link text-white-50" href="#" aria-disabled="true">Settings</a>
                 </nav>
             </aside>
