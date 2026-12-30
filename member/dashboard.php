@@ -402,6 +402,7 @@ $paymentStatusesList = paymentStatuses();
                     <a class="nav-link" href="#payments">Payments</a>
                     <a class="nav-link" href="#attendance">Attendance</a>
                     <a class="nav-link" href="#workouts">Workout plans</a>
+                    <a class="nav-link" href="<?php echo e(BASE_URL); ?>/member/progress.php">Progress tracking</a>
                 </nav>
 
                 <div class="d-none d-lg-block mt-4 pt-3 border-top border-light border-opacity-25">
