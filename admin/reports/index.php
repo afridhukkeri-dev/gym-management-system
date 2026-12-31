@@ -428,7 +428,7 @@ $user = currentUser();
                 <a class="nav-link" href="<?php echo e(BASE_URL); ?>/admin/payments/index.php">Payments</a>
                 <a class="nav-link" href="<?php echo e(BASE_URL); ?>/admin/attendance/index.php">Attendance</a>
                 <a class="nav-link" href="<?php echo e(BASE_URL); ?>/admin/workout-plans/index.php">Workout Plans</a>
-                <a class="nav-link" href="#" aria-disabled="true">Progress</a>
+                <a class="nav-link" href="<?php echo e(BASE_URL); ?>/admin/progress/index.php">Progress</a>
                 <a class="nav-link active" href="<?php echo e(BASE_URL); ?>/admin/reports/index.php" aria-current="page">Reports</a>
                 <a class="nav-link" href="#" aria-disabled="true">Settings</a>
             </nav>
@@ -517,7 +517,7 @@ $user = currentUser();
                         <input class="form-control" type="date" id="date_to" name="date_to" value="<?php echo e($dateTo); ?>">
                     </div>
                     <div class="col-12 d-flex gap-2">
-                        <button class="btn btn-primary" type="submit">Apply filters</button>
+                        <button class="btn btn-primary" type="submit">Filter Results</button>
                         <a class="btn btn-outline-secondary" href="<?php echo e($clearUrl); ?>">Clear filters</a>
                     </div>
                 </form>

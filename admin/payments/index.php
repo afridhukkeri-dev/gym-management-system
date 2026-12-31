@@ -150,7 +150,7 @@ $paginationQuery = http_build_query([
                     <a class="nav-link active bg-white bg-opacity-10 text-white" href="<?php echo e(BASE_URL); ?>/admin/payments/index.php" aria-current="page">Payments</a>
                     <a class="nav-link text-white-50" href="<?php echo e(BASE_URL); ?>/admin/attendance/index.php">Attendance</a>
                     <a class="nav-link text-white-50" href="<?php echo e(BASE_URL); ?>/admin/workout-plans/index.php">Workout Plans</a>
-                    <a class="nav-link text-white-50" href="#" aria-disabled="true">Progress</a>
+                    <a class="nav-link text-white-50" href="<?php echo e(BASE_URL); ?>/admin/progress/index.php">Progress</a>
                     <a class="nav-link text-white-50" href="<?php echo e(BASE_URL); ?>/admin/reports/index.php">Reports</a>
                     <a class="nav-link text-white-50" href="#" aria-disabled="true">Settings</a>
                 </nav>
@@ -211,7 +211,7 @@ $paginationQuery = http_build_query([
                             <input class="form-control" type="date" id="date_to" name="date_to" value="<?php echo e($dateTo); ?>">
                         </div>
                         <div class="col-12 d-flex gap-2">
-                            <button class="btn btn-outline-primary" type="submit">Apply filters</button>
+                            <button class="btn btn-outline-primary" type="submit">Filter Results</button>
                             <a class="btn btn-outline-secondary" href="<?php echo e(BASE_URL); ?>/admin/payments/index.php">Clear filters</a>
                         </div>
                     </form>

@@ -164,7 +164,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                     <a class="nav-link" href="<?php echo htmlspecialchars(BASE_URL, ENT_QUOTES, 'UTF-8'); ?>/admin/payments/index.php">Payments</a>
                     <a class="nav-link" href="<?php echo htmlspecialchars(BASE_URL, ENT_QUOTES, 'UTF-8'); ?>/admin/attendance/index.php">Attendance</a>
                     <a class="nav-link" href="<?php echo htmlspecialchars(BASE_URL, ENT_QUOTES, 'UTF-8'); ?>/admin/workout-plans/index.php">Workout Plans</a>
-                    <a class="nav-link disabled" href="#">Progress</a>
+                    <a class="nav-link" href="<?php echo e(BASE_URL); ?>/admin/progress/index.php">Progress</a>
                     <a class="nav-link" href="<?php echo e(BASE_URL); ?>/admin/reports/index.php">Reports</a>
                     <a class="nav-link disabled" href="#">Settings</a>
                 </nav>
