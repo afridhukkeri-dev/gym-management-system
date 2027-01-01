@@ -182,6 +182,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <link
         rel="stylesheet"
         href="<?php echo htmlspecialchars(BASE_URL, ENT_QUOTES, 'UTF-8'); ?>/assets/css/style.css"
+    <script src="<?php echo e(BASE_URL); ?>/assets/js/theme.php"></script>
+    <script defer src="<?php echo e(BASE_URL); ?>/assets/js/script.js"></script>
     >
 
     <style>

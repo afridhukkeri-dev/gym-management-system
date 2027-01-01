@@ -67,6 +67,25 @@ function isValidEmail(string $email): bool
     return filter_var($email, FILTER_VALIDATE_EMAIL) !== false;
 }
 
+function normalizeThemePreference(string $theme): string
+{
+    return in_array($theme, ['light', 'dark'], true) ? $theme : 'light';
+}
+
+function themePreference(): string
+{
+    return normalizeThemePreference((string) ($_SESSION['theme_preference'] ?? 'light'));
+}
+
+function setThemePreference(string $theme): void
+{
+    if (session_status() === PHP_SESSION_NONE) {
+        initializeSession();
+    }
+
+    $_SESSION['theme_preference'] = normalizeThemePreference($theme);
+}
+
 function isPositiveNumber(mixed $value): bool
 {
     if (!is_numeric($value)) {

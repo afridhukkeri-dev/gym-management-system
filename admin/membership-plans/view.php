@@ -36,6 +36,8 @@ try {
     <title><?php echo htmlspecialchars(APP_NAME, ENT_QUOTES, 'UTF-8'); ?> | Plan Details</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="<?php echo htmlspecialchars(BASE_URL, ENT_QUOTES, 'UTF-8'); ?>/assets/css/style.css">
+    <script src="<?php echo e(BASE_URL); ?>/assets/js/theme.php"></script>
+    <script defer src="<?php echo e(BASE_URL); ?>/assets/js/script.js"></script>
     <style>
         body {
             background: #f4f7fb;

@@ -48,6 +48,8 @@ $assignedPlans = $workoutPlanStmt->fetchAll();
     <title><?php echo htmlspecialchars(APP_NAME, ENT_QUOTES, 'UTF-8'); ?> | Trainer Profile</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="<?php echo htmlspecialchars(BASE_URL, ENT_QUOTES, 'UTF-8'); ?>/assets/css/style.css">
+    <script src="<?php echo e(BASE_URL); ?>/assets/js/theme.php"></script>
+    <script defer src="<?php echo e(BASE_URL); ?>/assets/js/script.js"></script>
     <style>
         body { background: #f4f7fb; min-height: 100vh; }
         .dashboard-card { border: 1px solid #e5e7eb; border-radius: 18px; background: #fff; box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04); }

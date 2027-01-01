@@ -57,6 +57,8 @@ $successMessage = getFlash('success');
     <title><?php echo e(APP_NAME); ?> | Payment Details</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="<?php echo e(BASE_URL); ?>/assets/css/style.css">
+    <script src="<?php echo e(BASE_URL); ?>/assets/js/theme.php"></script>
+    <script defer src="<?php echo e(BASE_URL); ?>/assets/js/script.js"></script>
 </head>
 <body>
     <div class="container-fluid p-0">
@@ -77,7 +79,7 @@ $successMessage = getFlash('success');
                     <a class="nav-link text-white-50" href="<?php echo e(BASE_URL); ?>/admin/workout-plans/index.php">Workout Plans</a>
                     <a class="nav-link text-white-50" href="<?php echo e(BASE_URL); ?>/admin/progress/index.php">Progress</a>
                     <a class="nav-link text-white-50" href="<?php echo e(BASE_URL); ?>/admin/reports/index.php">Reports</a>
-                    <a class="nav-link text-white-50" href="#" aria-disabled="true">Settings</a>
+                    <a class="nav-link text-white-50" href="<?php echo e(BASE_URL); ?>/admin/settings/index.php">Settings</a>
                 </nav>
             </aside>
             <main class="col-lg-10 px-3 px-md-4 py-4 workout-reveal">

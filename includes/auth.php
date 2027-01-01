@@ -63,6 +63,30 @@ function requireLogin(): void
         setFlash('error', 'Your session has expired. Please log in again.');
         redirect(BASE_URL . '/login.php');
     }
+
+    try {
+        syncThemePreference(getDatabaseConnection());
+    } catch (Throwable $e) {
+        if (DEBUG_MODE) {
+            error_log('Theme preference load failed: ' . $e->getMessage());
+        }
+    }
+}
+
+function syncThemePreference(PDO $pdo): void
+{
+    $stmt = $pdo->prepare(
+        'SELECT setting_value
+         FROM gym_settings
+         WHERE setting_key = :setting_key
+         LIMIT 1'
+    );
+    $stmt->execute([':setting_key' => 'theme_preference']);
+    $setting = $stmt->fetch();
+
+    if ($setting) {
+        setThemePreference((string) $setting['setting_value']);
+    }
 }
 
 /**

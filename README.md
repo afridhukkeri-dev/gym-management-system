@@ -42,6 +42,14 @@ This project is designed for a BCA final-year project and provides a strong base
 4. Choose the file:
    `database/gym_management.sql`
 5. Click Go to import.
+6. In phpMyAdmin, select the `gym_management` database and import:
+   `database/migrations/001_create_gym_settings.sql`
+
+To run the migration from the command line, use:
+
+```bash
+mysql -u root -p gym_management < database/migrations/001_create_gym_settings.sql
+```
 
 ## Local URL
 
